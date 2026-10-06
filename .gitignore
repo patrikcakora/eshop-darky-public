@@ -216,3 +216,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Node (Tailwind build)
+node_modules/
+
+# Social content generator output (Imperium Toolbox)
+social_content/

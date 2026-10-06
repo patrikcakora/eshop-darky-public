@@ -3402,6 +3402,114 @@
     "dims": "A4 3mm"
   },
   {
+    "id": "A190",
+    "code": "D0040",
+    "name": "Vzpomínková pro Pavlíka",
+    "price": 0,
+    "super": "",
+    "cat": "Gifts",
+    "description": "<div class=\"space-y-4\">\n    <p class=\"text-lg italic font-semibold\"> Gifts vyrobený s láskou.</p>\n    <p>Věřím, že vám bude dělat radost každý den.</p>\n</div>",
+    "usage": "",
+    "eshop": "",
+    "bestseller": "",
+    "outlet": "",
+    "type": "",
+    "img_count": 0,
+    "rank": 0,
+    "alt": "Ručně vyrobený Gifts - Vzpomínková pro Pavlíka",
+    "dims": ""
+  },
+  {
+    "id": "A191",
+    "code": "D0041",
+    "name": "Vzpomínková pro Marcela (Ondase)",
+    "price": 0,
+    "super": "",
+    "cat": "Gifts",
+    "description": "<div class=\"space-y-4\">\n    <p class=\"text-lg italic font-semibold\"> Gifts vyrobený s láskou.</p>\n    <p>Věřím, že vám bude dělat radost každý den.</p>\n</div>",
+    "usage": "",
+    "eshop": "",
+    "bestseller": "",
+    "outlet": "",
+    "type": "",
+    "img_count": 0,
+    "rank": 0,
+    "alt": "Ručně vyrobený Gifts - Vzpomínková pro Marcela (Ondase)",
+    "dims": ""
+  },
+  {
+    "id": "A192",
+    "code": "D0042",
+    "name": "Lippy svatební podtácek",
+    "price": 0,
+    "super": "",
+    "cat": "Gifts",
+    "description": "<div class=\"space-y-4\">\n    <p class=\"text-lg italic font-semibold\"> Gifts vyrobený s láskou.</p>\n    <p>Věřím, že vám bude dělat radost každý den.</p>\n</div>",
+    "usage": "",
+    "eshop": "",
+    "bestseller": "",
+    "outlet": "",
+    "type": "",
+    "img_count": 0,
+    "rank": 0,
+    "alt": "Ručně vyrobený Gifts - Lippy svatební podtácek",
+    "dims": "10cm"
+  },
+  {
+    "id": "A193",
+    "code": "D0043",
+    "name": "Strejda Poslouchám",
+    "price": 0,
+    "super": "",
+    "cat": "Gifts",
+    "description": "<div class=\"space-y-4\">\n    <p class=\"text-lg italic font-semibold\"> Gifts vyrobený s láskou.</p>\n    <p>Věřím, že vám bude dělat radost každý den.</p>\n</div>",
+    "usage": "",
+    "eshop": "",
+    "bestseller": "",
+    "outlet": "",
+    "type": "",
+    "img_count": 0,
+    "rank": 0,
+    "alt": "Ručně vyrobený Gifts - Strejda Poslouchám",
+    "dims": "10cm"
+  },
+  {
+    "id": "A194",
+    "code": "D0044",
+    "name": "Strejda Spam Alert",
+    "price": 0,
+    "super": "",
+    "cat": "Gifts",
+    "description": "<div class=\"space-y-4\">\n    <p class=\"text-lg italic font-semibold\"> Gifts vyrobený s láskou.</p>\n    <p>Věřím, že vám bude dělat radost každý den.</p>\n</div>",
+    "usage": "",
+    "eshop": "",
+    "bestseller": "",
+    "outlet": "",
+    "type": "",
+    "img_count": 0,
+    "rank": 0,
+    "alt": "Ručně vyrobený Gifts - Strejda Spam Alert",
+    "dims": "10cm"
+  },
+  {
+    "id": "A195",
+    "code": "A0007",
+    "name": "Mesh framed",
+    "price": 0,
+    "super": "",
+    "cat": "Title",
+    "description": "<div class=\"space-y-4\">\n    <p class=\"text-lg italic font-semibold\"> Title vyrobený s láskou.</p>\n    <p>Věřím, že vám bude dělat radost každý den.</p>\n</div>",
+    "usage": "",
+    "eshop": "",
+    "bestseller": "",
+    "outlet": "",
+    "type": "",
+    "img_count": 0,
+    "rank": 0,
+    "alt": "Ručně vyrobený Title - Mesh framed",
+    "dims": "ERROR"
+  },
+  {
     "id": "D1",
     "code": "GA-ARNAK-TABLET",
     "name": "Arnak holder for tablets",
@@ -3507,7 +3615,7 @@
     "img_count": 0,
     "rank": 0,
     "alt": "Ručně vyrobený  - Adapter for Prusa spools",
-    "dims": "103,5 g"
+    "dims": "135 g"
   },
   {
     "id": "D7",
@@ -3723,7 +3831,7 @@
     "img_count": 0,
     "rank": 0,
     "alt": "Ručně vyrobený  - Mars ships (5+3 favourite)",
-    "dims": "#VALUE!"
+    "dims": "37 g"
   },
   {
     "id": "D19",
@@ -3741,7 +3849,7 @@
     "img_count": 0,
     "rank": 0,
     "alt": "Ručně vyrobený  - Na křídlech - komplet insert perforovaný",
-    "dims": "#VALUE!"
+    "dims": "360 g"
   },
   {
     "id": "D20",
@@ -3813,7 +3921,7 @@
     "img_count": 0,
     "rank": 0,
     "alt": "Ručně vyrobený  - Witcher Leshy",
-    "dims": "#VALUE!"
+    "dims": "40,26 g"
   },
   {
     "id": "D24",
@@ -3831,7 +3939,7 @@
     "img_count": 0,
     "rank": 0,
     "alt": "Ručně vyrobený  - Witcher Noonwraith",
-    "dims": "#VALUE!"
+    "dims": "6,1 g"
   },
   {
     "id": "D25",
@@ -3849,7 +3957,7 @@
     "img_count": 0,
     "rank": 0,
     "alt": "Ručně vyrobený  - Witcher Arachas",
-    "dims": "#VALUE!"
+    "dims": "11,15 g"
   },
   {
     "id": "D26",
@@ -3867,7 +3975,7 @@
     "img_count": 0,
     "rank": 0,
     "alt": "Ručně vyrobený  - Witcher Crone Brewess",
-    "dims": "#VALUE!"
+    "dims": "7,07 g"
   },
   {
     "id": "D27",
@@ -3885,7 +3993,7 @@
     "img_count": 0,
     "rank": 0,
     "alt": "Ručně vyrobený  - Witcher Crone Weavess",
-    "dims": "#VALUE!"
+    "dims": "6,59 g"
   },
   {
     "id": "D28",
@@ -3903,7 +4011,7 @@
     "img_count": 0,
     "rank": 0,
     "alt": "Ručně vyrobený  - Witcher Crone Whispess",
-    "dims": "#VALUE!"
+    "dims": "6,46 g"
   },
   {
     "id": "D29",
@@ -3921,7 +4029,7 @@
     "img_count": 0,
     "rank": 0,
     "alt": "Ručně vyrobený  - Witcher Noonwraith + pedestal",
-    "dims": "#VALUE!"
+    "dims": "10,05 g"
   },
   {
     "id": "D30",
@@ -3939,7 +4047,7 @@
     "img_count": 0,
     "rank": 0,
     "alt": "Ručně vyrobený  - Witcher Crone Brewess + pedestal",
-    "dims": "#VALUE!"
+    "dims": "12,03 g"
   },
   {
     "id": "D31",
@@ -3957,7 +4065,7 @@
     "img_count": 0,
     "rank": 0,
     "alt": "Ručně vyrobený  - Witcher Crone Weavess + pedestal",
-    "dims": "#VALUE!"
+    "dims": "11,23 g"
   },
   {
     "id": "D32",
@@ -3975,7 +4083,7 @@
     "img_count": 0,
     "rank": 0,
     "alt": "Ručně vyrobený  - Witcher Crone Whispess + pedestal",
-    "dims": "#VALUE!"
+    "dims": "10,79 g"
   },
   {
     "id": "D33",
@@ -3993,7 +4101,7 @@
     "img_count": 0,
     "rank": 0,
     "alt": "Ručně vyrobený  - Adapter for PM spools (own) - big",
-    "dims": "#VALUE!"
+    "dims": "37 g"
   },
   {
     "id": "D34",
@@ -4011,7 +4119,7 @@
     "img_count": 0,
     "rank": 0,
     "alt": "Ručně vyrobený  - Adapter for PM spools (own) - big",
-    "dims": "#VALUE!"
+    "dims": "37 g"
   },
   {
     "id": "D35",
@@ -4029,7 +4137,7 @@
     "img_count": 0,
     "rank": 0,
     "alt": "Ručně vyrobený  - Adapter for PM spools (own) - small",
-    "dims": "#VALUE!"
+    "dims": "33 g"
   },
   {
     "id": "D36",
@@ -4047,11 +4155,11 @@
     "img_count": 0,
     "rank": 0,
     "alt": "Ručně vyrobený  - Witcher Noonwraith + pedestal (bigger)",
-    "dims": "#VALUE!"
+    "dims": "30 g"
   },
   {
     "id": "D37",
-    "code": "FR-HONZA-FESTOOL",
+    "code": "FR-HONZA-FESTOOLFOUND",
     "name": "Festool found model",
     "price": 0,
     "super": "",
@@ -4065,7 +4173,7 @@
     "img_count": 0,
     "rank": 0,
     "alt": "Ručně vyrobený  - Festool found model",
-    "dims": "#VALUE!"
+    "dims": "12 g"
   },
   {
     "id": "D38",
@@ -4083,7 +4191,7 @@
     "img_count": 0,
     "rank": 0,
     "alt": "Ručně vyrobený  - Adapter for PM spools (own) - several versions",
-    "dims": "#VALUE!"
+    "dims": "192 g"
   },
   {
     "id": "D39",
@@ -4101,7 +4209,7 @@
     "img_count": 0,
     "rank": 0,
     "alt": "Ručně vyrobený  - Witcher Arachas - big",
-    "dims": "#VALUE!"
+    "dims": "23 g"
   },
   {
     "id": "D40",
@@ -4119,7 +4227,7 @@
     "img_count": 0,
     "rank": 0,
     "alt": "Ručně vyrobený  - Adapter for PM spools (own) - final version",
-    "dims": "#VALUE!"
+    "dims": "130,88 g"
   },
   {
     "id": "D41",
@@ -4137,7 +4245,7 @@
     "img_count": 0,
     "rank": 0,
     "alt": "Ručně vyrobený  - Arnak - box-box insert",
-    "dims": "#VALUE!"
+    "dims": "952,85 g"
   },
   {
     "id": "D42",
@@ -4155,7 +4263,7 @@
     "img_count": 0,
     "rank": 0,
     "alt": "Ručně vyrobený  - Honza Festool adaptér",
-    "dims": "#VALUE!"
+    "dims": "15,94 g"
   },
   {
     "id": "D43",
@@ -4173,12 +4281,12 @@
     "img_count": 0,
     "rank": 0,
     "alt": "Ručně vyrobený  - Card holder for Petra - big (test)",
-    "dims": "#VALUE!"
+    "dims": "110,48 g"
   },
   {
     "id": "D44",
     "code": "GA-BRASS-TRAINBOAT1",
-    "name": "Color test on ship and boat",
+    "name": "Dual black-gold color test on ship and boat",
     "price": 0,
     "super": "",
     "cat": "",
@@ -4190,8 +4298,8 @@
     "type": "",
     "img_count": 0,
     "rank": 0,
-    "alt": "Ručně vyrobený  - Color test on ship and boat",
-    "dims": "#VALUE!"
+    "alt": "Ručně vyrobený  - Dual black-gold color test on ship and boat",
+    "dims": "28,35 g"
   },
   {
     "id": "D45",
@@ -4209,7 +4317,7 @@
     "img_count": 0,
     "rank": 0,
     "alt": "Ručně vyrobený  - Brass boat grey",
-    "dims": "#VALUE!"
+    "dims": "19,09 g"
   },
   {
     "id": "D46",
@@ -4227,7 +4335,7 @@
     "img_count": 0,
     "rank": 0,
     "alt": "Ručně vyrobený  - Brass 14x boats grey",
-    "dims": "#VALUE!"
+    "dims": "40,11 g"
   },
   {
     "id": "D47",
@@ -4245,7 +4353,7 @@
     "img_count": 0,
     "rank": 0,
     "alt": "Ručně vyrobený  - Brass 15x trains grey",
-    "dims": "#VALUE!"
+    "dims": "52,6 g"
   },
   {
     "id": "D48",
@@ -4263,7 +4371,7 @@
     "img_count": 0,
     "rank": 0,
     "alt": "Ručně vyrobený  - Brass 15x trains red copper",
-    "dims": "#VALUE!"
+    "dims": "52,6 g"
   },
   {
     "id": "D49",
@@ -4281,7 +4389,7 @@
     "img_count": 0,
     "rank": 0,
     "alt": "Ručně vyrobený  - Bambu Waste collector",
-    "dims": "#VALUE!"
+    "dims": "86,96 g"
   },
   {
     "id": "D50",
@@ -4299,7 +4407,7 @@
     "img_count": 0,
     "rank": 0,
     "alt": "Ručně vyrobený  - Brass 15x boats red copper",
-    "dims": "#VALUE!"
+    "dims": "41,77 g"
   },
   {
     "id": "D51",
@@ -4317,7 +4425,7 @@
     "img_count": 0,
     "rank": 0,
     "alt": "Ručně vyrobený  - Brass 15x trains gold",
-    "dims": "#VALUE!"
+    "dims": "52,64 g"
   },
   {
     "id": "D52",
@@ -4335,7 +4443,7 @@
     "img_count": 0,
     "rank": 0,
     "alt": "Ručně vyrobený  - Brass 15x boats gold",
-    "dims": "#VALUE!"
+    "dims": "41,89 g"
   },
   {
     "id": "D53",
@@ -4353,7 +4461,7 @@
     "img_count": 0,
     "rank": 0,
     "alt": "Ručně vyrobený  - Brass 15x trains purple",
-    "dims": "#VALUE!"
+    "dims": "52,66 g"
   },
   {
     "id": "D54",
@@ -4371,7 +4479,7 @@
     "img_count": 0,
     "rank": 0,
     "alt": "Ručně vyrobený  - Brass 15x boats purple",
-    "dims": "#VALUE!"
+    "dims": "41,64 g"
   },
   {
     "id": "D55",
@@ -4389,7 +4497,7 @@
     "img_count": 0,
     "rank": 0,
     "alt": "Ručně vyrobený  - Brass Player insert gold",
-    "dims": "#VALUE!"
+    "dims": "75,62 g"
   },
   {
     "id": "D56",
@@ -4407,7 +4515,7 @@
     "img_count": 0,
     "rank": 0,
     "alt": "Ručně vyrobený  - Brass Player insert purple",
-    "dims": "#VALUE!"
+    "dims": "74,69 g"
   },
   {
     "id": "D57",
@@ -4425,7 +4533,7 @@
     "img_count": 0,
     "rank": 0,
     "alt": "Ručně vyrobený  - Brass Player insert grey",
-    "dims": "#VALUE!"
+    "dims": "73,57 g"
   },
   {
     "id": "D58",
@@ -4443,7 +4551,7 @@
     "img_count": 0,
     "rank": 0,
     "alt": "Ručně vyrobený  - Brass Player insert red copper",
-    "dims": "#VALUE!"
+    "dims": "74,41 g"
   },
   {
     "id": "D59",
@@ -4461,7 +4569,7 @@
     "img_count": 0,
     "rank": 0,
     "alt": "Ručně vyrobený  - Brass insert",
-    "dims": "#VALUE!"
+    "dims": "306,73 g"
   },
   {
     "id": "D60",
@@ -4479,7 +4587,7 @@
     "img_count": 0,
     "rank": 0,
     "alt": "Ručně vyrobený  - Raspberry Pi first test print",
-    "dims": "#VALUE!"
+    "dims": "20,56 g"
   },
   {
     "id": "D61",
@@ -4497,12 +4605,12 @@
     "img_count": 0,
     "rank": 0,
     "alt": "Ručně vyrobený  - Brass 15x boats gold - from diferent source",
-    "dims": "#VALUE!"
+    "dims": "32,97 g"
   },
   {
     "id": "D62",
-    "code": "GA-BRASS-STAFF",
-    "name": "Brown-blue-bronze brass staff",
+    "code": "GA-ARNAK-STAFF",
+    "name": "Brown-blue-bronze arnak staff",
     "price": 0,
     "super": "",
     "cat": "",
@@ -4514,7 +4622,7 @@
     "type": "",
     "img_count": 0,
     "rank": 0,
-    "alt": "Ručně vyrobený  - Brown-blue-bronze brass staff",
+    "alt": "Ručně vyrobený  - Brown-blue-bronze arnak staff",
     "dims": "27,32 g"
   },
   {
@@ -4556,7 +4664,7 @@
   {
     "id": "D65",
     "code": "GA-KUTNA-INSERTPLAYER",
-    "name": "Kutná Hora color player part of insert",
+    "name": "Kutná Hora color player parts of insert",
     "price": 0,
     "super": "",
     "cat": "",
@@ -4568,7 +4676,403 @@
     "type": "",
     "img_count": 0,
     "rank": 0,
-    "alt": "Ručně vyrobený  - Kutná Hora color player part of insert",
+    "alt": "Ručně vyrobený  - Kutná Hora color player parts of insert",
     "dims": "151,68 g"
+  },
+  {
+    "id": "D66",
+    "code": "FR-DAVID-WITCHER1",
+    "name": "Set figrurek 50mm pro Davida Witcher (5 figurek)",
+    "price": 0,
+    "super": "",
+    "cat": "",
+    "description": "<div class=\"space-y-4\">\n    <p class=\"text-lg italic font-semibold\">  vyrobený s láskou.</p>\n    <p>Věřím, že vám bude dělat radost každý den.</p>\n</div>",
+    "usage": "",
+    "eshop": "unclear",
+    "bestseller": "",
+    "outlet": "",
+    "type": "",
+    "img_count": 0,
+    "rank": 0,
+    "alt": "Ručně vyrobený  - Set figrurek 50mm pro Davida Witcher (5 figurek)",
+    "dims": "39,6 g"
+  },
+  {
+    "id": "D67",
+    "code": "FR-DAVID-WITCHER2",
+    "name": "Set figrurek 50mm pro Davida Witcher 2 (2 figurky)",
+    "price": 0,
+    "super": "",
+    "cat": "",
+    "description": "<div class=\"space-y-4\">\n    <p class=\"text-lg italic font-semibold\">  vyrobený s láskou.</p>\n    <p>Věřím, že vám bude dělat radost každý den.</p>\n</div>",
+    "usage": "",
+    "eshop": "unclear",
+    "bestseller": "",
+    "outlet": "",
+    "type": "",
+    "img_count": 0,
+    "rank": 0,
+    "alt": "Ručně vyrobený  - Set figrurek 50mm pro Davida Witcher 2 (2 figurky)",
+    "dims": "14,12 g"
+  },
+  {
+    "id": "D68",
+    "code": "HO-BATH-BLADEHOLDER1",
+    "name": "Holder na žiletku a mezizubní kartáčky",
+    "price": 0,
+    "super": "",
+    "cat": "",
+    "description": "<div class=\"space-y-4\">\n    <p class=\"text-lg italic font-semibold\">  vyrobený s láskou.</p>\n    <p>Věřím, že vám bude dělat radost každý den.</p>\n</div>",
+    "usage": "",
+    "eshop": "unclear",
+    "bestseller": "",
+    "outlet": "",
+    "type": "",
+    "img_count": 0,
+    "rank": 0,
+    "alt": "Ručně vyrobený  - Holder na žiletku a mezizubní kartáčky",
+    "dims": "34,75 g"
+  },
+  {
+    "id": "D69",
+    "code": "HO-BATH-BLADEHOLDER2",
+    "name": "Holder na žiletku a mezizubní kartáčky",
+    "price": 0,
+    "super": "",
+    "cat": "",
+    "description": "<div class=\"space-y-4\">\n    <p class=\"text-lg italic font-semibold\">  vyrobený s láskou.</p>\n    <p>Věřím, že vám bude dělat radost každý den.</p>\n</div>",
+    "usage": "",
+    "eshop": "unclear",
+    "bestseller": "",
+    "outlet": "",
+    "type": "",
+    "img_count": 0,
+    "rank": 0,
+    "alt": "Ručně vyrobený  - Holder na žiletku a mezizubní kartáčky",
+    "dims": "39,78 g"
+  },
+  {
+    "id": "D70",
+    "code": "FR-PETRA-CARDHOLDER1",
+    "name": "Test print for Petra Table Cardholder",
+    "price": 0,
+    "super": "",
+    "cat": "",
+    "description": "<div class=\"space-y-4\">\n    <p class=\"text-lg italic font-semibold\">  vyrobený s láskou.</p>\n    <p>Věřím, že vám bude dělat radost každý den.</p>\n</div>",
+    "usage": "",
+    "eshop": "unclear",
+    "bestseller": "",
+    "outlet": "",
+    "type": "",
+    "img_count": 0,
+    "rank": 0,
+    "alt": "Ručně vyrobený  - Test print for Petra Table Cardholder",
+    "dims": "31,05 g"
+  },
+  {
+    "id": "D71",
+    "code": "HO-BATH-BLADEHOLDERNET",
+    "name": "Stažený holder na mezizubní kartáček",
+    "price": 0,
+    "super": "",
+    "cat": "",
+    "description": "<div class=\"space-y-4\">\n    <p class=\"text-lg italic font-semibold\">  vyrobený s láskou.</p>\n    <p>Věřím, že vám bude dělat radost každý den.</p>\n</div>",
+    "usage": "",
+    "eshop": "unclear",
+    "bestseller": "",
+    "outlet": "",
+    "type": "",
+    "img_count": 0,
+    "rank": 0,
+    "alt": "Ručně vyrobený  - Stažený holder na mezizubní kartáček",
+    "dims": "48,11 g"
+  },
+  {
+    "id": "D72",
+    "code": "GA-MARS-OCEANS",
+    "name": "Mars Ocean tiles",
+    "price": 0,
+    "super": "",
+    "cat": "",
+    "description": "<div class=\"space-y-4\">\n    <p class=\"text-lg italic font-semibold\">  vyrobený s láskou.</p>\n    <p>Věřím, že vám bude dělat radost každý den.</p>\n</div>",
+    "usage": "",
+    "eshop": "unclear",
+    "bestseller": "",
+    "outlet": "",
+    "type": "",
+    "img_count": 0,
+    "rank": 0,
+    "alt": "Ručně vyrobený  - Mars Ocean tiles",
+    "dims": "21,98 g"
+  },
+  {
+    "id": "D73",
+    "code": "GA-BRASS-COAL",
+    "name": "Brass Coal",
+    "price": 0,
+    "super": "",
+    "cat": "",
+    "description": "<div class=\"space-y-4\">\n    <p class=\"text-lg italic font-semibold\">  vyrobený s láskou.</p>\n    <p>Věřím, že vám bude dělat radost každý den.</p>\n</div>",
+    "usage": "",
+    "eshop": "unclear",
+    "bestseller": "",
+    "outlet": "",
+    "type": "",
+    "img_count": 0,
+    "rank": 0,
+    "alt": "Ručně vyrobený  - Brass Coal",
+    "dims": "10,76 g"
+  },
+  {
+    "id": "D74",
+    "code": "GI-LIPPY-SPIDERMAN1",
+    "name": "Red, blue white spiderman V1",
+    "price": 0,
+    "super": "",
+    "cat": "",
+    "description": "<div class=\"space-y-4\">\n    <p class=\"text-lg italic font-semibold\">  vyrobený s láskou.</p>\n    <p>Věřím, že vám bude dělat radost každý den.</p>\n</div>",
+    "usage": "",
+    "eshop": "unclear",
+    "bestseller": "",
+    "outlet": "",
+    "type": "",
+    "img_count": 0,
+    "rank": 0,
+    "alt": "Ručně vyrobený  - Red, blue white spiderman V1",
+    "dims": "60,31 g"
+  },
+  {
+    "id": "D75",
+    "code": "GI-LIPPY-SPIDERMAN2",
+    "name": "Red, blue white spiderman V2",
+    "price": 0,
+    "super": "",
+    "cat": "",
+    "description": "<div class=\"space-y-4\">\n    <p class=\"text-lg italic font-semibold\">  vyrobený s láskou.</p>\n    <p>Věřím, že vám bude dělat radost každý den.</p>\n</div>",
+    "usage": "",
+    "eshop": "unclear",
+    "bestseller": "",
+    "outlet": "",
+    "type": "",
+    "img_count": 0,
+    "rank": 0,
+    "alt": "Ručně vyrobený  - Red, blue white spiderman V2",
+    "dims": "91,34 g"
+  },
+  {
+    "id": "D76",
+    "code": "GI-LIPPY-VENOMSPIDERMAN1",
+    "name": "Black spiderman",
+    "price": 0,
+    "super": "",
+    "cat": "",
+    "description": "<div class=\"space-y-4\">\n    <p class=\"text-lg italic font-semibold\">  vyrobený s láskou.</p>\n    <p>Věřím, že vám bude dělat radost každý den.</p>\n</div>",
+    "usage": "",
+    "eshop": "unclear",
+    "bestseller": "",
+    "outlet": "",
+    "type": "",
+    "img_count": 0,
+    "rank": 0,
+    "alt": "Ručně vyrobený  - Black spiderman",
+    "dims": "0 g"
+  },
+  {
+    "id": "D77",
+    "code": "FR-PETRA-CARDHOLDER2",
+    "name": "Test print for Petra Table Cardholder - longer",
+    "price": 0,
+    "super": "",
+    "cat": "",
+    "description": "<div class=\"space-y-4\">\n    <p class=\"text-lg italic font-semibold\">  vyrobený s láskou.</p>\n    <p>Věřím, že vám bude dělat radost každý den.</p>\n</div>",
+    "usage": "",
+    "eshop": "unclear",
+    "bestseller": "",
+    "outlet": "",
+    "type": "",
+    "img_count": 0,
+    "rank": 0,
+    "alt": "Ručně vyrobený  - Test print for Petra Table Cardholder - longer",
+    "dims": "37,04 g"
+  },
+  {
+    "id": "D78",
+    "code": "PR-RASPI-COVER2",
+    "name": "Raspberry Pi second test print",
+    "price": 0,
+    "super": "",
+    "cat": "",
+    "description": "<div class=\"space-y-4\">\n    <p class=\"text-lg italic font-semibold\">  vyrobený s láskou.</p>\n    <p>Věřím, že vám bude dělat radost každý den.</p>\n</div>",
+    "usage": "",
+    "eshop": "unclear",
+    "bestseller": "",
+    "outlet": "",
+    "type": "",
+    "img_count": 0,
+    "rank": 0,
+    "alt": "Ručně vyrobený  - Raspberry Pi second test print",
+    "dims": "21,99 g"
+  },
+  {
+    "id": "D79",
+    "code": "GA-NEMESIS-PROJECT",
+    "name": "Nemesis additions (without eggs)",
+    "price": 0,
+    "super": "",
+    "cat": "",
+    "description": "<div class=\"space-y-4\">\n    <p class=\"text-lg italic font-semibold\">  vyrobený s láskou.</p>\n    <p>Věřím, že vám bude dělat radost každý den.</p>\n</div>",
+    "usage": "",
+    "eshop": "unclear",
+    "bestseller": "",
+    "outlet": "",
+    "type": "",
+    "img_count": 0,
+    "rank": 0,
+    "alt": "Ručně vyrobený  - Nemesis additions (without eggs)",
+    "dims": "238,87 g"
+  },
+  {
+    "id": "D80",
+    "code": "GA-NEMESIS-EGGS",
+    "name": "Nemesis additions - eggs",
+    "price": 0,
+    "super": "",
+    "cat": "",
+    "description": "<div class=\"space-y-4\">\n    <p class=\"text-lg italic font-semibold\">  vyrobený s láskou.</p>\n    <p>Věřím, že vám bude dělat radost každý den.</p>\n</div>",
+    "usage": "",
+    "eshop": "unclear",
+    "bestseller": "",
+    "outlet": "",
+    "type": "",
+    "img_count": 0,
+    "rank": 0,
+    "alt": "Ručně vyrobený  - Nemesis additions - eggs",
+    "dims": "0 g"
+  },
+  {
+    "id": "D81",
+    "code": "GA-WYRMSPAN-GOLD",
+    "name": "Wyrmspan resources - gold bars",
+    "price": 0,
+    "super": "",
+    "cat": "",
+    "description": "<div class=\"space-y-4\">\n    <p class=\"text-lg italic font-semibold\">  vyrobený s láskou.</p>\n    <p>Věřím, že vám bude dělat radost každý den.</p>\n</div>",
+    "usage": "",
+    "eshop": "unclear",
+    "bestseller": "",
+    "outlet": "",
+    "type": "",
+    "img_count": 0,
+    "rank": 0,
+    "alt": "Ručně vyrobený  - Wyrmspan resources - gold bars",
+    "dims": "15,59 g"
+  },
+  {
+    "id": "D82",
+    "code": "GA-WYRMSPAN-MEAT",
+    "name": "Wyrmspan resources - meat",
+    "price": 0,
+    "super": "",
+    "cat": "",
+    "description": "<div class=\"space-y-4\">\n    <p class=\"text-lg italic font-semibold\">  vyrobený s láskou.</p>\n    <p>Věřím, že vám bude dělat radost každý den.</p>\n</div>",
+    "usage": "",
+    "eshop": "unclear",
+    "bestseller": "",
+    "outlet": "",
+    "type": "",
+    "img_count": 0,
+    "rank": 0,
+    "alt": "Ručně vyrobený  - Wyrmspan resources - meat",
+    "dims": "17,36 g"
+  },
+  {
+    "id": "D83",
+    "code": "GA-WYRMSPAN-CRYSTAL",
+    "name": "Wyrmspan resources - crystal",
+    "price": 0,
+    "super": "",
+    "cat": "",
+    "description": "<div class=\"space-y-4\">\n    <p class=\"text-lg italic font-semibold\">  vyrobený s láskou.</p>\n    <p>Věřím, že vám bude dělat radost každý den.</p>\n</div>",
+    "usage": "",
+    "eshop": "unclear",
+    "bestseller": "",
+    "outlet": "",
+    "type": "",
+    "img_count": 0,
+    "rank": 0,
+    "alt": "Ručně vyrobený  - Wyrmspan resources - crystal",
+    "dims": "12,43 g"
+  },
+  {
+    "id": "D84",
+    "code": "GA-WYRMSPAN-MILK",
+    "name": "Wyrmspan resources - milk",
+    "price": 0,
+    "super": "",
+    "cat": "",
+    "description": "<div class=\"space-y-4\">\n    <p class=\"text-lg italic font-semibold\">  vyrobený s láskou.</p>\n    <p>Věřím, že vám bude dělat radost každý den.</p>\n</div>",
+    "usage": "",
+    "eshop": "unclear",
+    "bestseller": "",
+    "outlet": "",
+    "type": "",
+    "img_count": 0,
+    "rank": 0,
+    "alt": "Ručně vyrobený  - Wyrmspan resources - milk",
+    "dims": "18,61 g"
+  },
+  {
+    "id": "D85",
+    "code": "LM-JIG-ADAPTER",
+    "name": "Ortur jig setup (with defect parts)",
+    "price": 0,
+    "super": "",
+    "cat": "",
+    "description": "<div class=\"space-y-4\">\n    <p class=\"text-lg italic font-semibold\">  vyrobený s láskou.</p>\n    <p>Věřím, že vám bude dělat radost každý den.</p>\n</div>",
+    "usage": "",
+    "eshop": "unclear",
+    "bestseller": "",
+    "outlet": "",
+    "type": "",
+    "img_count": 0,
+    "rank": 0,
+    "alt": "Ručně vyrobený  - Ortur jig setup (with defect parts)",
+    "dims": "495,87 g"
+  },
+  {
+    "id": "D86",
+    "code": "GI-CAKMACH-BRUNDA1",
+    "name": "Gift Bruno flexi had",
+    "price": 0,
+    "super": "",
+    "cat": "",
+    "description": "<div class=\"space-y-4\">\n    <p class=\"text-lg italic font-semibold\">  vyrobený s láskou.</p>\n    <p>Věřím, že vám bude dělat radost každý den.</p>\n</div>",
+    "usage": "",
+    "eshop": "unclear",
+    "bestseller": "",
+    "outlet": "",
+    "type": "",
+    "img_count": 0,
+    "rank": 0,
+    "alt": "Ručně vyrobený  - Gift Bruno flexi had",
+    "dims": "37,69 g"
+  },
+  {
+    "id": "D87",
+    "code": "GI-LIPPY-SVATBA",
+    "name": "Lippy svatební obálka",
+    "price": 0,
+    "super": "",
+    "cat": "",
+    "description": "<div class=\"space-y-4\">\n    <p class=\"text-lg italic font-semibold\">  vyrobený s láskou.</p>\n    <p>Věřím, že vám bude dělat radost každý den.</p>\n</div>",
+    "usage": "",
+    "eshop": "unclear",
+    "bestseller": "",
+    "outlet": "",
+    "type": "",
+    "img_count": 0,
+    "rank": 0,
+    "alt": "Ručně vyrobený  - Lippy svatební obálka",
+    "dims": "24,72 g"
   }
 ]

@@ -1,0 +1,512 @@
+id,name,price,cat,usage,code,stock,subcat,bestseller,outlet,type,eshop,fler,super,description,img,img_count,alt,gender,rank,dims
+A1,Happiness,59,Deska,"Dekorace, Citáty",T0001,4,S,,yes,stock,yes,,dřevěná,,,,,f,10,A4 3mm
+A2,Malý psí věšák - Greyhound,99,Věšák,Mazlíčci,V0001,7,V1,,yes,stock,yes,,dřevěná,,,,,m,10,A4 3mm
+A3,Time to walk - husky (lazurovaný),59,Deska,Mazlíčci,T0002,1,S,,yes,stock,yes,,dřevěná,,,,,f,10,A4 3mm
+A4,Malý věšák pro psy - Mops (lazurovaný),99,Věšák,Mazlíčci,V0002,3,V2,,yes,stock,yes,,dřevěná,,,,,m,10,A4 3mm
+A5,Plný lásky a chlupů,199,Věšák,Mazlíčci,V0005,4,R,,no,stock,yes,,dřevěná,,,,,m,20,A4 3mm
+A6,Bathroom not internet cafe,49,Deska,"Dekorace, Dárek",T0006,4,S,,no,stock,yes,,dřevěná,,,,,f,20,A5 3mm
+A7,Talking board,0,Deska,Jiné,T0007,3,S,,,stock,unclear,,dřevěná,,,,,f,,
+A8,Masožravky,59,Deska,"Příroda, Květiny",T0008,1,S,,yes,stock,yes,,dřevěná,,,,,f,10,A4 3mm
+A9,Dog map,99,Deska,"Mazlíčci, Dárek",T0009,1,,,no,stock,yes,,dřevěná,,,,,f,30,A4 3mm
+A10,Watching stars,0,Deska,Jiné,T0010,0,??,,,,unclear,,,,,,,f,,
+A11,Ships,49,Deska,"Dekorace, dárek",T0011,1,,,no,stock,yes,,dřevěná,,,,,f,10,A5 3mm
+A12,Jdu na jedno,49,Deska,"Pivo, Dárek",T0012,1,,,no,stock,yes,,dřevěná,,,,,f,15,A5 3mm
+A13,Co můžeš udělat dnes,0,Deska,Jiné,T0013,0,,,,,unclear,,,,,,,f,,
+A14,Můj táta opraví všechno,0,Deska,Jiné,T0014,0,,,,,unclear,,,,,,,f,,
+A15,World map,0,Deska,Jiné,T0015,0,,,,,unclear,,,,,,,f,,
+A16,Strom,39,Kulatý podtácek,"Příroda, Stromy",C0001,8,,yes,no,stock,yes,,dřevěný,,,,,m,80,10cm
+A17,Sea series - korály,39,Kulatý podtácek,"Příroda, Moře",C0002,1,,,no,stock,yes,,dřevěný,,,,,m,10,10cm
+A18,Fungi series - muchomůrky,39,Kulatý podtácek,"Příroda, Houby",C0003,0,,,no,stock,yes,,dřevěný,,,,,m,20,10cm
+A19,Desert series,39,Kulatý podtácek,"Příroda, Poušť",C0004,1,,,no,stock,yes,,dřevěný,,,,,m,20,10cm
+A20,Bylinky,39,Kulatý podtácek,Příroda,C0005,1,,,no,stock,yes,,dřevěný,,,,,m,20,10cm
+A21,Hory,39,Kulatý podtácek,"Příroda, Hory",C0006,0,,,no,stock,yes,,dřevěný,,,,,m,40,10cm
+A22,Květiny,39,Kulatý podtácek,"Příroda, Květiny",C0007,1,,,no,stock,yes,,dřevěný,,,,,m,10,10cm
+A23,Měsíční,39,Kulatý podtácek,"Vesmír, Měsíc",C0008,1,,,no,stock,yes,,dřevěný,,,,,m,10,10cm
+A24,Ornament,39,Kulatý podtácek,"Dekorace, Ornamenty",C0009,1,,,no,stock,yes,,dřevěný,,,,,m,10,10cm
+A25,AI trees,0,Kulatý podtácek,Jiné,C0010,0,,,,,unclear,,dřevěný,,,,,m,,10cm
+A26,Pivní podtácek,39,Hranatý podtácek,"Pivo, Dárek",B0001,1,,,no,stock,yes,,dřevěný,,,,,m,10,10cm
+A27,Loď na moři,39,Hranatý podtácek,Dekorace,B0002,1,,,no,stock,yes,,dřevěný,,,,,m,10,10cm
+A28,Květiny,39,Hranatý podtácek,"Příroda, Květiny",B0003,1,,,no,stock,yes,,dřevěný,,,,,m,10,10cm
+A29,Psi,0,Hranatý podtácek,Jiné,B0004,0,,,,stock,unclear,,,,,,,m,,10cm
+A30,AI Traveler chest,0,Truhla,Jiné,R0001,0,,,,,unclear,,dřevěná,,,,,f,,
+A31,Měsíční,449,Truhla,"Vesmír, Měsíc",R0002,1,,,no,stock,yes,,dřevěná,,,,,f,10,"22x16x10,5cm"
+A32,Kompas cestovatele (30x20x13),999,Truhla,"Příroda, Cestování",R0003,1,,yes,no,stock,yes,,dřevěná,,,,,f,100,30x20x13cm oblé rohy DAP 
+A33,Psí lékárnička,899,Truhla,Mazlíčci,R0004,1,,,no,stock,yes,,dřevěná,,,,,f,90,30x25x10cm
+A34,Dogs,0,Klíčenka,Jiné,J0001,1,,,,stock,unclear,,dřevěná,,,,,f,,A4 3mm
+A35,Traveler,0,Zápisník,Jiné,Z0001,0,,,,,unclear,,,,,,,m,,
+A36,Album 1,0,Album,Jiné,P0001,0,,,,,unclear,,,,,,,n,,
+A37,Mesh (150Kč deska),0,Extras,Jiné,Y0001,2,,no,,,no,no,,,,,,m,,A5 3mm
+A38,Vzorkovnice A4 M3,0,Extras,Jiné,Y0002,1,,no,,,no,no,,,,,,m,,A5 3mm
+A39,Vzorkovnice A4 fotky,0,Extras,Jiné,Y0003,1,,no,,,no,no,,,,,,m,,A5 3mm
+A40,Vzorkovnice A4 M4,0,Extras,Jiné,Y0004,1,,no,,,no,no,,,,,,m,,A5 3mm
+A41,Mesh A4 na šířku,0,Extras,Jiné,Y0005,1,,no,,,no,no,,,,,,m,,A5 3mm
+A42,Termoska bez úpravy,0,Termoska,Jiné,L0000,0,,no,,,no,no,,,,,,f,,
+A43,Truhla HP Usersi,0,Gifts,Jiné,D0007,0,,no,,,no,no,,,,,,m,,"22x16x13,5cm"
+A44,2 truhly Petra,0,Gifts,Jiné,D0011,0,,no,,,no,no,,,,,,m,,"22x16,5x9cm"
+A45,Truhla na poklady mom,0,Gifts,Jiné,D0012,0,,no,,,no,no,,,,,,m,,30x20x10cm
+A46,Truhla Ondra dítě pokladnička,0,Gifts,Jiné,D0015,0,,no,,,no,no,,,,,,m,,14x11x10cm
+A47,Truhla Usersi Supernatural,0,Gifts,Jiné,D0016,0,,no,,,no,no,,,,,,m,,30x20x15cm
+A48,Truhla Wayne Venom,0,Gifts,Jiné,D0013,0,,no,,,no,no,,,,,,m,,"22x16x10,5cm"
+A49,Truhla teta kytky,0,Gifts,Jiné,D0014,1,,no,,,no,no,,,,,,m,,
+A50,Andrejka clipboard,0,Gifts,Jiné,D0018,1,,no,,,no,no,,,,,,m,,159x224mm
+A51,Čača svatba - RSVP design,0,Gifts,Jiné,D0017,0,,no,,,no,no,,,,,,m,,
+A52,Witte svatba,0,Gifts,Jiné,D0019,0,,no,,,no,no,,,,,,m,,10cm
+A53,Cutout shapes,0,Knižní záložka,Jiné,M0001,0,,,,,unclear,,,,,,,f,,
+A54,Sea series,0,Knižní záložka,Jiné,M0002,0,,,,,unclear,,,,,,,f,,
+A55,Fungi series,0,Knižní záložka,Jiné,M0003,0,,,,,unclear,,,,,,,f,,
+A56,Bylinky,0,Knižní záložka,Jiné,M0004,0,,,,,unclear,,,,,,,f,,
+A57,Carnivour flowers,0,Knižní záložka,Jiné,M0005,0,,,,,unclear,,,,,,,f,,
+A58,Moon phases,0,Knižní záložka,Jiné,M0006,0,,,,,unclear,,,,,,,f,,
+A59,Měsíční,19,Knižní záložka,"Vesmír, Měsíc",M0007,8,,,no,stock,yes,,dřevěná,,,,,f,20,
+A60,AI Ornamentals,0,Knižní záložka,Jiné,M0008,0,,,,,unclear,,,,,,,f,,
+A61,Luční kvítí,0,Knižní záložka,Jiné,M0009,0,,,,,unclear,,,,,,,f,,
+A62,Symbol - ochranný pentagram,19,Knižní záložka,Symboly,M0010,16,,,no,stock,yes,,dřevěná,,,,,f,15,
+A63,Trees,0,Knižní záložka,Jiné,M0011,0,,,,,unclear,,,,,,,f,,
+A64,Mountains,0,Knižní záložka,Jiné,M0012,0,,,,,unclear,,,,,,,f,,
+A65,AI flowers,0,Knižní záložka,Jiné,M0013,0,,,,,unclear,,,,,,,f,,
+A66,Blesky,0,Knižní záložka,Jiné,M0014,0,,,,,unclear,,,,,,,f,,
+A67,Hory,0,Truhla,Jiné,R0007,0,,,,,unclear,,,,,,,f,,30x20x15cm
+A68,Symbol - ochranný pentagram,1 999,Truhla,Symboly,R0008,1,,,no,unique,yes,,dřevěná,,,,,f,100,30x20x15cm
+A69,Květiny pro nejlepší maminku,2 499,Truhla,"Rodina, Dárek",R0009,1,,,no,unique,yes,,dřevěná,,,,,f,100,30x20x15cm
+A70,Moon phases,0,Truhla,Jiné,R0010,0,,,,,unclear,,,,,,,f,,30x20x15cm
+A71,Můj táta opraví všechno,499,Truhla,"Rodina, Dárek",R0011,1,,,no,stock,yes,,dřevěná,,,,,f,10,
+A72,Dragon,0,Truhla,Jiné,R0012,0,,,,,unclear,,,,,,,f,,30x25x15cm
+A73,,0,Truhla,Jiné,R0013,0,,,,,unclear,,,,,,,f,,
+A74,Dračí pokladnička - tady hlídám já,449,Pokladnička,"Dekorace, Draci",U0001,1,,,no,stock,yes,,dřevěná,,,,,f,20,14x11x10cm
+A75,Čača svatba - bookmark,0,Gifts,Jiné,D0020,0,,no,,,no,no,,,,,,m,,
+A76,Čača svatba - podtácek,0,Gifts,Jiné,D0021,0,,no,,,no,no,,,,,,m,,10cm
+A77,Čača svatba - Shot,0,Gifts,Jiné,D0022,1,,no,,,no,no,,,,,,m,,"0,2l"
+A78,Čača svatba - Denča,0,Gifts,Jiné,D0023,1,,no,,,no,no,,,,,,m,,
+A79,Čača svatba - Ondra,0,Gifts,Jiné,D0024,1,,no,,,no,no,,,,,,m,,30x25x15cm
+A80,Dračí sklenička,79,Sklo,Draci,G0001,1,,,yes,stock,yes,,skleněné,,,,,n,10,
+A81,Denča - Ester,0,Gifts,Jiné,D0025,0,,no,,,no,no,,,,,,m,,A4 3mm
+A82,Denča - Bruno,0,Gifts,Jiné,D0026,0,,no,,,no,no,,,,,,m,,A4 3mm
+A83,Dragon bookmarks,0,Knižní záložka,Jiné,M0015,0,,,,,unclear,,,,,,,f,,
+A84,Greyhound mix,19,Knižní záložka,Mazlíčci,M0016,8,,,no,stock,yes,,dřevěná,,,,,f,10,
+A85,Zubní víla,159,Krabička,Děti,X0001,1,,,no,stock,yes,,dřevěná,,,,,f,10,10x6x5cm
+A86,Zubní víla Zoubek se jménem,249,Krabička,Děti,X0002,2,,,no,order,yes,,dřevěná,,,,,f,10,10x6x5cm
+A87,Svatební na prstýnky,159,Krabička,"Svatba, Dárek",X0003,0,,,no,stock,yes,,dřevěná,,,,,f,30,10x6x5cm
+A88,Svatební na prstýnky se jménem,0,Krabička,Jiné,X0004,2,,,no,order,unclear,,dřevěná,,,,,f,,10x6x5cm
+A89,Pokladnička novomanželům,449,Pokladnička,"Svatba, Dárek",U0002,1,,,no,stock,yes,,dřevěná,,,,,f,30,14x11x10cm
+A90,Pokladnička novomanželům se jménem,0,Pokladnička,Jiné,U0003,1,,,no,order,unclear,,dřevěná,,,,,f,,14x11x10cm
+A91,Pokladnička novomanželům zaoblená,449,Pokladnička,"Svatba, Dárek",U0004,0,,,no,order,yes,,dřevěná,,,,,f,30,14x11x10cm
+A92,Pokladnička pro novorozeně,0,Pokladnička,Jiné,U0005,0,,,,,unclear,,,,,,,f,,14x11x10cm
+A93,Happiness is reality minus expectations,399,Truhla,"Dekorace, Citáty",R0022,1,,,yes,stock,yes,,dřevěná,,,,,f,10,
+A94,Dragon 2 (A4),0,Truhla,Jiné,R0023,0,,,,,unclear,,,,,,,f,,
+A95,Bear (A4),0,Truhla,Jiné,R0024,0,,,,,unclear,,,,,,,f,,
+A96,Mountains,0,Truhla,Jiné,R0025,0,,,,,unclear,,,,,,,f,,30x20x15cm
+A97,Ellie+Ciri psí známka kulatá,0,Gifts,Jiné,D0027,6,,no,,,no,no,,,,,,m,,25mm
+A98,Ellie+Ciri psí známka kost,0,Gifts,Jiné,D0028,0,,no,,,no,no,,,,,,m,,"5x3,5cm"
+A99,Mountains dog tag kulatá,0,Psí známka,Jiné,K0001,2,,,,stock,unclear,,,,,,,f,,25mm
+A100,Forest dog tag kulatá,0,Psí známka,Jiné,K0002,2,,,,stock,unclear,,,,,,,f,,25mm
+A101,Dog paw dog tag kulatá,0,Psí známka,Jiné,K0003,0,,,,,unclear,,,,,,,f,,25mm
+A102,Alternative moon dog tag kulatá,0,Psí známka,Jiné,K0004,2,,,,stock,unclear,,,,,,,f,,25mm
+A103,Hory a les - kulatá,0,Psí známka,"Mazlíčci, Příroda, Stromy",K0005,2,,,no,stock,not yet,,kovová,,,,,f,,25mm
+A104,Kompas cestovatele (30x20x15),999,Truhla,"Cestování, Příroda",R0003_1,0,,,no,stock,yes,,dřevěná,,,,,f,80,30x20x15cm
+A105,Lippy 1 + 1,0,Gifts,Jiné,D0029,0,,no,,,no,no,,,,,,m,,"22x16x10,5cm"
+A106,Poukaz na výlet,0,Gifts,Jiné,D0030,0,,no,,,no,no,,,,,,m,,ERROR
+A107,Cedulka pro psy,0,Deska,Jiné,T0016,1,,,,stock,unclear,,dřevěná,,,,,f,,A4 3mm
+A108,Lippy Vzpomínky A+Z,0,Gifts,Jiné,D0031,0,,no,,,no,no,,,,,,m,,"22x16x10,5cm"
+A109,"Dog tag paw kulatá (custom, N)",0,Psí známka,Jiné,K0003_1,0,,,,,unclear,,,,,,,f,,25mm
+A110,"Dog tag paw kulatá (custom, N-N)",0,Psí známka,Jiné,K0003_2,0,,,,,unclear,,,,,,,f,,25mm
+A111,"Dog tag paw kulatá (custom, NN-A)",0,Psí známka,Jiné,K0003_3,0,,no,,,no,no,,,,,,f,,25mm
+A112,AI travelers compass (30x20x10),0,Truhla,Jiné,R0003_2,0,,,,,unclear,,,,,,,f,,30x20x10cm
+A113,Psí tety ze Shellky,0,Gifts,Jiné,D0032,0,,no,,,no,no,,,,,,m,,10cm
+A114,Mountain forest full dog tag kulatá (N),0,Psí známka,Jiné,K0005_1,0,,,,,unclear,,,,,,,f,,25mm
+A115,Mountain forest full dog tag kulatá (N-N),0,Psí známka,Jiné,K0005_2,0,,no,,,no,no,,,,,,f,,25mm
+A116,Mountain forest full dog tag kulatá (NN-A),0,Psí známka,Jiné,K0005_3,0,,,,,unclear,,,,,,,f,,25mm
+A117,Niki truhla na obojky,0,Gifts,Jiné,D0033,0,,no,,,no,no,,,,,,m,,30x20x15cm
+A118,Jerome clipboard,0,Gifts,Jiné,D0034,0,,no,,,no,no,,,,,,m,,159x224mm
+A119,Luis clipboard,0,Gifts,Jiné,D0035,0,,no,,,no,no,,,,,,m,,159x224mm
+A120,Ráďa Vánoční truhlička,0,Gifts,Jiné,D0036,0,,no,,,no,no,,,,,,m,,
+A121,Ráďa Domíkovo tvorba,0,Gifts,Jiné,D0037,0,,no,,,no,no,,,,,,m,,30x30x15cm
+A122,Petra clipboard narozky,0,Gifts,Jiné,D0038,1,,no,,,no,no,,,,,,m,,159x224mm
+A123,Karolína Shell - Timmy sklenice,0,Gifts,Jiné,D0039,4,,no,,,no,no,,,,,,m,,
+A124,Malý věšák pro psy - Retrívr,99,Věšák,Mazlíčci,V0003,4,V2,,yes,stock,yes,,dřevěná,,,,,m,10,A4 3mm
+A125,Time to walk - husky,59,Deska,Mazlíčci,T0003,1,,,no,stock,yes,,dřevěná,,,,,f,20,A4 3mm
+A126,Time to walk - retrívr,59,Deska,Mazlíčci,T0004,5,,,no,stock,yes,,dřevěná,,,,,f,20,A4 3mm
+A127,Malý věšák pro psy - Retrívr (dub),149,Věšák,Mazlíčci,V0004,1,,,yes,stock,yes,,dřevěná,,,,,m,10,A4 4mm
+A128,Time to walk - německý ovčák,59,Deska,Mazlíčci,T0017,1,,,no,stock,yes,,dřevěná,,,,,f,10,A4 3mm
+A129,Pivní podtácek 2,39,Hranatý podtácek,"Pivo, Dárek",B0005,1,,,no,stock,yes,,dřevěný,,,,,m,10,10cm
+A130,Loď na moři 2,39,Hranatý podtácek,Dekorace,B0006,1,,,no,stock,yes,,dřevěný,,,,,m,10,10cm
+A131,Loď na moři 3,39,Hranatý podtácek,Dekorace,B0007,1,,,no,stock,yes,,dřevěný,,,,,m,10,10cm
+A132,Loď na moři 4,39,Hranatý podtácek,Dekorace,B0008,1,,,no,stock,yes,,dřevěný,,,,,m,10,10cm
+A133,Květiny 2,39,Hranatý podtácek,"Příroda, Květiny",B0009,1,,,no,stock,yes,,dřevěný,,,,,m,10,10cm
+A134,Sea series - želva,39,Kulatý podtácek,"Příroda, Moře",C0011,0,,yes,no,stock,yes,,dřevěný,,,,,m,30,10cm
+A135,Sea series - velryba,39,Kulatý podtácek,"Příroda, Moře",C0012,1,,,no,stock,yes,,dřevěný,,,,,m,30,10cm
+A136,Sea series - ryba,39,Kulatý podtácek,"Příroda, Moře",C0013,1,,,no,stock,yes,,dřevěný,,,,,m,15,10cm
+A137,Sea series - kladivoun,39,Kulatý podtácek,"Příroda, Moře",C0014,1,,,no,stock,yes,,dřevěný,,,,,m,30,10cm
+A138,Sea series - sépie,39,Kulatý podtácek,"Příroda, Moře",C0015,1,,,no,stock,yes,,dřevěný,,,,,m,30,10cm
+A139,Sea series - mořský koník,39,Kulatý podtácek,"Příroda, Moře",C0016,1,,,no,stock,yes,,dřevěný,,,,,m,30,10cm
+A140,Sea series - žralok,39,Kulatý podtácek,"Příroda, Moře",C0017,1,,,no,stock,yes,,dřevěný,,,,,m,30,10cm
+A141,Sea series - rejnok,39,Kulatý podtácek,"Příroda, Moře",C0018,0,,,no,stock,yes,,dřevěný,,,,,m,30,10cm
+A142,Sea series - medúza,39,Kulatý podtácek,"Příroda, Moře",C0019,1,,,no,stock,yes,,dřevěný,,,,,m,30,10cm
+A143,Sea series - kosatky,39,Kulatý podtácek,"Příroda, Moře",C0020,1,,,no,stock,yes,,dřevěný,,,,,m,30,10cm
+A144,Fungi series - Smrž,39,Kulatý podtácek,"Příroda, Houby",C0021,0,,,no,stock,yes,,dřevěný,,,,,m,30,10cm
+A145,Fungi series - Trs hub,39,Kulatý podtácek,"Příroda, Houby",C0022,0,,,no,stock,yes,,dřevěný,,,,,m,10,10cm
+A146,Desert series 2,39,Kulatý podtácek,"Příroda, Poušť",C0023,0,,,no,stock,yes,,dřevěný,,,,,m,10,10cm
+A147,Desert series 3,39,Kulatý podtácek,"Příroda, Poušť",C0024,1,,,no,stock,yes,,dřevěný,,,,,m,10,10cm
+A148,Desert series 4,39,Kulatý podtácek,"Příroda, Poušť",C0025,1,,,no,stock,yes,,dřevěný,,,,,m,10,10cm
+A149,Bylinky 2,39,Kulatý podtácek,Příroda,C0026,1,,,no,stock,yes,,dřevěný,,,,,m,10,10cm
+A150,Hory 2,39,Kulatý podtácek,"Příroda, Hory",C0027,0,,,no,stock,yes,,dřevěný,,,,,m,10,10cm
+A151,Květiny 2,39,Kulatý podtácek,"Příroda, Květiny",C0028,1,,,no,stock,yes,,dřevěný,,,,,m,10,10cm
+A152,Květiny 3,39,Kulatý podtácek,"Příroda, Květiny",C0029,1,,,no,stock,yes,,dřevěný,,,,,m,10,10cm
+A153,Květiny 4,39,Kulatý podtácek,"Příroda, Květiny",C0030,1,,,no,stock,yes,,dřevěný,,,,,m,10,10cm
+A154,Měsíční 2,39,Kulatý podtácek,"Vesmír, Měsíc",C0031,1,,,no,stock,yes,,dřevěný,,,,,m,20,10cm
+A155,Měsíční 3,39,Kulatý podtácek,"Vesmír, Měsíc",C0032,1,,,no,stock,yes,,dřevěný,,,,,m,20,10cm
+A156,Měsíční 4,39,Kulatý podtácek,"Vesmír, Měsíc",C0033,1,,,no,stock,yes,,dřevěný,,,,,m,20,10cm
+A157,Měsíční 5,39,Kulatý podtácek,"Vesmír, Měsíc",C0034,1,,,no,stock,yes,,dřevěný,,,,,m,20,10cm
+A158,Měsíční 6,39,Kulatý podtácek,"Vesmír, Měsíc",C0035,1,,,no,stock,yes,,dřevěný,,,,,m,20,10cm
+A159,Ornamenty 2,39,Kulatý podtácek,"Dekorace, Ornamenty",C0036,1,,,no,stock,yes,,dřevěný,,,,,m,15,10cm
+A160,Ornamenty 3,39,Kulatý podtácek,"Dekorace, Ornamenty",C0037,1,,,no,stock,yes,,dřevěný,,,,,m,15,10cm
+A161,Ornamenty 4,39,Kulatý podtácek,"Dekorace, Ornamenty",C0038,1,,,no,stock,yes,,dřevěný,,,,,m,15,10cm
+A162,Fungi series - Liška,39,Kulatý podtácek,"Příroda, Houby",C0039,0,,,no,stock,yes,,dřevěný,,,,,m,10,10cm
+A163,Květiny 5,39,Kulatý podtácek,"Příroda, Květiny",C0040,0,,,no,stock,not yet,,dřevěný,,,,,m,,10cm
+A164,Květiny 6,39,Kulatý podtácek,"Příroda, Květiny",C0041,0,,,no,stock,not yet,,dřevěný,,,,,m,,10cm
+A165,Hory 3,39,Kulatý podtácek,"Příroda, Hory",C0042,0,,,no,stock,not yet,,dřevěný,,,,,m,,10cm
+A166,Měsíční 7,39,Kulatý podtácek,"Vesmír, Měsíc",C0043,0,,,no,stock,not yet,,dřevěný,,,,,m,,10cm
+A167,Měsíční 8,39,Kulatý podtácek,"Vesmír, Měsíc",C0044,0,,,no,stock,not yet,,dřevěný,,,,,m,,10cm
+A168,Měsíční 9,39,Kulatý podtácek,"Vesmír, Měsíc",C0045,0,,,no,stock,not yet,,dřevěný,,,,,m,,10cm
+A169,Měsíční 10,39,Kulatý podtácek,"Vesmír, Měsíc",C0046,0,,,no,stock,not yet,,dřevěný,,,,,m,,10cm
+A170,Měsíční 11,39,Kulatý podtácek,"Vesmír, Měsíc",C0047,0,,,no,stock,not yet,,dřevěný,,,,,m,,10cm
+A171,Měsíční 12,39,Kulatý podtácek,"Vesmír, Měsíc",C0048,0,,,no,stock,not yet,,dřevěný,,,,,m,,10cm
+A172,Měsíční 13,39,Kulatý podtácek,"Vesmír, Měsíc",C0049,0,,,no,stock,not yet,,dřevěný,,,,,m,,10cm
+A173,Pivní podtácek 3,39,Hranatý podtácek,"Pivo, Dárek",B0010,0,,,no,stock,not yet,,dřevěný,,,,,m,,10cm
+A174,Loď na moři 5,39,Hranatý podtácek,Dekorace,B0011,0,,,no,stock,not yet,,dřevěný,,,,,m,,10cm
+A175,Loď na moři 6,39,Hranatý podtácek,Dekorace,B0012,0,,,no,stock,not yet,,dřevěný,,,,,m,,10cm
+A176,Loď na moři 7,39,Hranatý podtácek,Dekorace,B0013,0,,,no,stock,not yet,,dřevěný,,,,,m,,10cm
+A177,Psi 2,0,Hranatý podtácek,Jiné,B0014,0,,,,stock,unclear,,,,,,,m,,10cm
+A178,Greyhound,19,Knižní záložka,Mazlíčci,M0017,0,,,no,stock,yes,,dřevěná,,,,,f,20,
+A179,Greyhound 2,19,Knižní záložka,Mazlíčci,M0018,0,,,no,stock,yes,,dřevěná,,,,,f,20,
+A180,Greyhound 3,19,Knižní záložka,Mazlíčci,M0019,0,,,no,stock,yes,,dřevěná,,,,,f,20,
+A181,Greyhound 4,19,Knižní záložka,Mazlíčci,M0020,0,,,no,stock,yes,,dřevěná,,,,,f,20,
+A182,Greyhound 5,19,Knižní záložka,Mazlíčci,M0021,0,,,no,stock,yes,,dřevěná,,,,,f,20,
+A183,Greyhound 6,19,Knižní záložka,Mazlíčci,M0022,0,,,no,stock,yes,,dřevěná,,,,,f,20,
+A184,Greyhound 7,19,Knižní záložka,Mazlíčci,M0023,0,,,no,stock,yes,,dřevěná,,,,,f,20,
+A185,Greyhound 8,19,Knižní záložka,Mazlíčci,M0024,0,,,no,stock,yes,,dřevěná,,,,,f,20,
+A186,Malý psí věšák - Husky,99,Věšák,Mazlíčci,V0006,0,V1,,yes,stock,yes,,dřevěná,,,,,m,10,A4 3mm
+A187,Malý psí věšák - německý ovčák,99,Věšák,Mazlíčci,V0007,0,V1,,yes,stock,yes,,dřevěná,,,,,m,10,A4 3mm
+A188,Masožravky 2,59,Deska,"Příroda, Květiny",T0018,1,S,,yes,stock,yes,,dřevěná,,,,,f,10,A4 3mm
+A189,Masožravky 3,59,Deska,"Příroda, Květiny",T0019,1,S,,yes,stock,yes,,dřevěná,,,,,f,10,A4 3mm
+A190,,,,,,0,,,,,,,,,,,,,,
+A191,,,,,,0,,,,,,,,,,,,,,
+A192,,0,,,,0,,,,,,,,,,,,,,
+A193,,0,,,,0,,,,,,,,,,,,,,
+A194,,0,,,,0,,,,,,,,,,,,,,
+A195,,0,,,,0,,,,,,,,,,,,,,
+A196,,0,,,,0,,,,,,,,,,,,,,
+A197,,0,,,,0,,,,,,,,,,,,,,
+A198,,0,,,,0,,,,,,,,,,,,,,
+A199,,0,,,,0,,,,,,,,,,,,,,
+A200,,0,,,,0,,,,,,,,,,,,,,
+A201,,0,,,,0,,,,,,,,,,,,,,
+A202,,0,,,,0,,,,,,,,,,,,,,
+A203,,0,,,,0,,,,,,,,,,,,,,
+A204,,0,,,,0,,,,,,,,,,,,,,
+A205,,0,,,,0,,,,,,,,,,,,,,
+A206,,0,,,,0,,,,,,,,,,,,,,
+A207,,0,,,,0,,,,,,,,,,,,,,
+A208,,0,,,,0,,,,,,,,,,,,,,
+A209,,0,,,,0,,,,,,,,,,,,,,
+A210,,0,,,,0,,,,,,,,,,,,,,
+A211,,0,,,,0,,,,,,,,,,,,,,
+A212,,0,,,,0,,,,,,,,,,,,,,
+A213,,0,,,,0,,,,,,,,,,,,,,
+A214,,0,,,,0,,,,,,,,,,,,,,
+A215,,0,,,,0,,,,,,,,,,,,,,
+A216,,0,,,,0,,,,,,,,,,,,,,
+A217,,0,,,,0,,,,,,,,,,,,,,
+A218,,0,,,,0,,,,,,,,,,,,,,
+A219,,0,,,,0,,,,,,,,,,,,,,
+A220,,0,,,,0,,,,,,,,,,,,,,
+A221,,0,,,,0,,,,,,,,,,,,,,
+A222,,0,,,,0,,,,,,,,,,,,,,
+A223,,0,,,,0,,,,,,,,,,,,,,
+A224,,0,,,,0,,,,,,,,,,,,,,
+A225,,0,,,,0,,,,,,,,,,,,,,
+A226,,0,,,,0,,,,,,,,,,,,,,
+A227,,0,,,,0,,,,,,,,,,,,,,
+A228,,0,,,,0,,,,,,,,,,,,,,
+A229,,0,,,,0,,,,,,,,,,,,,,
+A230,,0,,,,0,,,,,,,,,,,,,,
+A231,,0,,,,0,,,,,,,,,,,,,,
+A232,,0,,,,0,,,,,,,,,,,,,,
+A233,,0,,,,0,,,,,,,,,,,,,,
+A234,,0,,,,0,,,,,,,,,,,,,,
+A235,,0,,,,0,,,,,,,,,,,,,,
+A236,,0,,,,0,,,,,,,,,,,,,,
+A237,,0,,,,0,,,,,,,,,,,,,,
+A238,,0,,,,0,,,,,,,,,,,,,,
+A239,,0,,,,0,,,,,,,,,,,,,,
+A240,,0,,,,0,,,,,,,,,,,,,,
+A241,,0,,,,0,,,,,,,,,,,,,,
+A242,,0,,,,0,,,,,,,,,,,,,,
+A243,,0,,,,0,,,,,,,,,,,,,,
+A244,,0,,,,0,,,,,,,,,,,,,,
+A245,,0,,,,0,,,,,,,,,,,,,,
+A246,,0,,,,0,,,,,,,,,,,,,,
+A247,,0,,,,0,,,,,,,,,,,,,,
+A248,,0,,,,0,,,,,,,,,,,,,,
+A249,,0,,,,0,,,,,,,,,,,,,,
+A250,,0,,,,0,,,,,,,,,,,,,,
+A251,,0,,,,0,,,,,,,,,,,,,,
+A252,,0,,,,0,,,,,,,,,,,,,,
+A253,,0,,,,0,,,,,,,,,,,,,,
+A254,,0,,,,0,,,,,,,,,,,,,,
+A255,,0,,,,0,,,,,,,,,,,,,,
+A256,,0,,,,0,,,,,,,,,,,,,,
+A257,,0,,,,0,,,,,,,,,,,,,,
+A258,,0,,,,0,,,,,,,,,,,,,,
+A259,,0,,,,0,,,,,,,,,,,,,,
+A260,,0,,,,0,,,,,,,,,,,,,,
+A261,,0,,,,0,,,,,,,,,,,,,,
+A262,,0,,,,0,,,,,,,,,,,,,,
+A263,,0,,,,0,,,,,,,,,,,,,,
+A264,,0,,,,0,,,,,,,,,,,,,,
+A265,,0,,,,0,,,,,,,,,,,,,,
+A266,,0,,,,0,,,,,,,,,,,,,,
+A267,,0,,,,0,,,,,,,,,,,,,,
+A268,,0,,,,0,,,,,,,,,,,,,,
+A269,,0,,,,0,,,,,,,,,,,,,,
+A270,,0,,,,0,,,,,,,,,,,,,,
+A271,,0,,,,0,,,,,,,,,,,,,,
+A272,,0,,,,0,,,,,,,,,,,,,,
+A273,,0,,,,0,,,,,,,,,,,,,,
+D1,Arnak holder for tablets,,,,GA-ARNAK-TABLET,1,Games,,,,unclear,,,,,,,,,51 g
+D2,Arnak holder for guardians,,,0,GA-ARNAK-GUARD,-1,Games,,,,,,,,,,,,,60 g
+D3,Arnak Gold coin,,,,GA-ARNAK-GOLD,33,Games,,,,unclear,,,,,,,,,33 g
+D4,Witcher holder for events and tasks,,,,GA-WITCHER-EVENT3,1,Games,,,,unclear,,,,,,,,,283 g
+D5,Witcher holder for action cards,,,,GA-WITCHER-ACTION,1,Games,,,,unclear,,,,,,,,,83 g
+D6,Adapter for Prusa spools,,,,BA-ADAPTER-PRUSA,3,Bambu-related,,,,unclear,,,,,,,,,"103,5 g"
+D7,Brass - steel resource,,,,GA-BRASS-STEEL,17,Games,,,,unclear,,,,,,,,,"5,3125 g"
+D8,One ring to rule them all,,,,GA-LOTR-RING,6,Games,,,,unclear,,,,,,,,,15 g
+D9,Arnak location one holder,,,,GA-ARNAK-LOCATIONONE,1,Games,,,,unclear,,,,,,,,,36 g
+D10,Arnak location two holder,,,,GA-ARNAK-LOCATIONTWO,1,Games,,,,unclear,,,,,,,,,36 g
+D11,Arnak helper holder,,,,GA-ARNAK-HELPER,1,Games,,,,unclear,,,,,,,,,41 g
+D12,Mars colony overlay (top+bottom),,,,GA-MARS-COLONIES,11,Games,,,,unclear,,,,,,,,,"104,5 g"
+D13,Mars player board overlay (1+meshes),,,,GA-MARS-PLAYER,1,Games,,,,unclear,,,,,,,,,32 g
+D14,Mars player board overlay (top+bottom),,,,GA-MARS-PLAYER2,2,Games,,,,unclear,,,,,,,,,134 g
+D15,Na křídlech - komplet insert,,,,GA-WYRMSPAN-INSERT,1,Games,,,,unclear,,,,,,,,,243 g
+D16,Mars senate overlay,,,,GA-MARS-SENATE,1,Games,,,,unclear,,,,,,,,,51 g
+D17,Bed scraper from Bambu,,,,BA-BAMBU-BEDSCRAPER,3,Bambu-related,,,,unclear,,,,,,,,,6 g
+D18,Mars ships (5+3 favourite),,,,GA-MARS-SHIPS,1,Games,,,,unclear,,,,,,,,,#VALUE!
+D19,Na křídlech - komplet insert perforovaný,,,,GA-WYRMSPAN-INSERT2,1,Games,,,,unclear,,,,,,,,,#VALUE!
+D20,Honza Costa první-druhá verze,,,,FR-HONZA-COSTA,3,Friends,,,,unclear,,,,,,,,,6 g
+D21,Honza Costa třetí-x verze,,,,FR-HONZA-COSTA2,4,Friends,,,,unclear,,,,,,,,,24 g
+D22,Honza Costa finální verze,,,,FR-HONZA-COSTA3,22,Friends,,,,unclear,,,,,,,,,154 g
+D23,Witcher Leshy,,,,GA-WITCHER-LESHY,1,Games,,,,unclear,,,,,,,,,#VALUE!
+D24,Witcher Noonwraith,,,,GA-WITCHER-NOONWRAITH,1,Games,,,,unclear,,,,,,,,,#VALUE!
+D25,Witcher Arachas,,,,GA-WITCHER-ARACHAS,1,Games,,,,unclear,,,,,,,,,#VALUE!
+D26,Witcher Crone Brewess,,,,GA-WITCHER-CRONEBREWESS,1,Games,,,,unclear,,,,,,,,,#VALUE!
+D27,Witcher Crone Weavess,,,,GA-WITCHER-CRONEWEAVESS,1,Games,,,,unclear,,,,,,,,,#VALUE!
+D28,Witcher Crone Whispess,,,,GA-WITCHER-CRONEWHISPESS,1,Games,,,,unclear,,,,,,,,,#VALUE!
+D29,Witcher Noonwraith + pedestal,,,,GA-WITCHER-NOONWRAITH2,1,Games,,,,unclear,,,,,,,,,#VALUE!
+D30,Witcher Crone Brewess + pedestal,,,,GA-WITCHER-CRONEBREWESS2,1,Games,,,,unclear,,,,,,,,,#VALUE!
+D31,Witcher Crone Weavess + pedestal,,,,GA-WITCHER-CRONEWEAVESS2,1,Games,,,,unclear,,,,,,,,,#VALUE!
+D32,Witcher Crone Whispess + pedestal,,,,GA-WITCHER-CRONEWHISPESS2,1,Games,,,,unclear,,,,,,,,,#VALUE!
+D33,Adapter for PM spools (own) - big,,,,BA-ADAPTER-PM,1,Bambu-related,,,,unclear,,,,,,,,,#VALUE!
+D34,Adapter for PM spools (own) - big,,,,BA-ADAPTER-PM2,1,Bambu-related,,,,unclear,,,,,,,,,#VALUE!
+D35,Adapter for PM spools (own) - small,,,,BA-ADAPTER-PM3,1,Bambu-related,,,,unclear,,,,,,,,,#VALUE!
+D36,Witcher Noonwraith + pedestal (bigger),,,,GA-WITCHER-NOONWRAITH3,1,Games,,,,unclear,,,,,,,,,#VALUE!
+D37,Festool found model,,,,FR-HONZA-FESTOOL,2,Friends,,,,unclear,,,,,,,,,#VALUE!
+D38,Adapter for PM spools (own) - several versions,,,,BA-ADAPTER-PM4,6,Bambu-related,,,,unclear,,,,,,,,,#VALUE!
+D39,Witcher Arachas - big,,,,GA-WITCHER-ARACHAS2,1,Games,,,,unclear,,,,,,,,,#VALUE!
+D40,Adapter for PM spools (own) - final version,,,,BA-ADAPTER-PM5,4,Bambu-related,,,,unclear,,,,,,,,,#VALUE!
+D41,Arnak - box-box insert,,,,GA-ARNAK-INSERT,1,Games,,,,unclear,,,,,,,,,#VALUE!
+D42,Honza Festool adaptér,,,,FR-HONZA-FESTOOL,2,Friends,,,,unclear,,,,,,,,,#VALUE!
+D43,Card holder for Petra - big (test),,,,FR-PETRA-BIGCARDHOLDER,1,Friends,,,,unclear,,,,,,,,,#VALUE!
+D44,Color test on ship and boat,,,,GA-BRASS-TRAINBOAT1,1,Games,,,,unclear,,,,,,,,,#VALUE!
+D45,Brass boat grey,,,,GA-BRASS-BOATGREY,1,Games,,,,unclear,,,,,,,,,#VALUE!
+D46,Brass 14x boats grey,,,,GA-BRASS-14BOATSGREY,1,Games,,,,unclear,,,,,,,,,#VALUE!
+D47,Brass 15x trains grey,,,,GA-BRASS-15TRAINSGREY,1,Games,,,,unclear,,,,,,,,,#VALUE!
+D48,Brass 15x trains red copper,,,,GA-BRASS-15TRAINSREDCOPPER,1,Games,,,,unclear,,,,,,,,,#VALUE!
+D49,Bambu Waste collector,,,,BA-MISC-WASTECOLLECTOR,1,Bambu-related,,,,unclear,,,,,,,,,#VALUE!
+D50,Brass 15x boats red copper,,,,GA-BRASS-15BOATSREDCOPPER,1,Games,,,,unclear,,,,,,,,,#VALUE!
+D51,Brass 15x trains gold,,,,GA-BRASS-15TRAINSGOLD,1,Games,,,,unclear,,,,,,,,,#VALUE!
+D52,Brass 15x boats gold,,,,GA-BRASS-15BOATSGOLD,1,Games,,,,unclear,,,,,,,,,#VALUE!
+D53,Brass 15x trains purple,,,,GA-BRASS-15TRAINSPURPLE,1,Games,,,,unclear,,,,,,,,,#VALUE!
+D54,Brass 15x boats purple,,,,GA-BRASS-15BOATSPURPLE,1,Games,,,,unclear,,,,,,,,,#VALUE!
+D55,Brass Player insert gold,,,,GA-BRASS-PLAYERINSERTGOLD,1,Games,,,,unclear,,,,,,,,,#VALUE!
+D56,Brass Player insert purple,,,,GA-BRASS-PLAYERINSERTPURPLE,1,Games,,,,unclear,,,,,,,,,#VALUE!
+D57,Brass Player insert grey,,,,GA-BRASS-PLAYERINSERTGREY,1,Games,,,,unclear,,,,,,,,,#VALUE!
+D58,Brass Player insert red copper,,,,GA-BRASS-PLAYERINSERTREDCOPPER,1,Games,,,,unclear,,,,,,,,,#VALUE!
+D59,Brass insert,,,,GA-BRASS-INSERT,1,Games,,,,unclear,,,,,,,,,#VALUE!
+D60,Raspberry Pi first test print,,,,PR-RASPI-COVER1,1,Practical,,,,unclear,,,,,,,,,#VALUE!
+D61,Brass 15x boats gold - from diferent source,,,,GA-BRASS-15BOATSGOLD1,1,Games,,,,unclear,,,,,,,,,#VALUE!
+D62,Brown-blue-bronze brass staff,,,,GA-BRASS-STAFF,1,Games,,,,unclear,,,,,,,,,"27,32 g"
+D63,Ark Nova complete insert,,,,GA-ARKNOVA-INSERT,1,Games,,,,unclear,,,,,,,,,"877,41 g"
+D64,Kutná Hora black part of insert,,,,GA-KUTNA-INSERTBLACK,1,Games,,,,unclear,,,,,,,,,"437,96 g"
+D65,Kutná Hora color player part of insert,,,,GA-KUTNA-INSERTPLAYER,1,Games,,,,unclear,,,,,,,,,"151,68 g"
+D66,,,,,,0,,,,,unclear,,,,,,,,, g
+D67,,,,,,0,,,,,unclear,,,,,,,,, g
+D68,,,,,,0,,,,,unclear,,,,,,,,, g
+D69,,,,,,0,,,,,unclear,,,,,,,,, g
+D70,,,,,,0,,,,,unclear,,,,,,,,, g
+D71,,,,,,0,,,,,unclear,,,,,,,,, g
+D72,,,,,,0,,,,,unclear,,,,,,,,, g
+D73,,,,,,0,,,,,unclear,,,,,,,,, g
+D74,,,,,,0,,,,,unclear,,,,,,,,, g
+D75,,,,,,0,,,,,unclear,,,,,,,,, g
+D76,,,,,,0,,,,,unclear,,,,,,,,, g
+D77,,,,,,0,,,,,unclear,,,,,,,,, g
+D78,,,,,,0,,,,,unclear,,,,,,,,, g
+D79,,,,,,0,,,,,unclear,,,,,,,,, g
+D80,,,,,,0,,,,,unclear,,,,,,,,, g
+D81,,,,,,0,,,,,unclear,,,,,,,,, g
+D82,,,,,,0,,,,,unclear,,,,,,,,, g
+D83,,,,,,0,,,,,unclear,,,,,,,,, g
+D84,,,,,,0,,,,,unclear,,,,,,,,, g
+D85,,,,,,0,,,,,unclear,,,,,,,,, g
+D86,,,,,,0,,,,,unclear,,,,,,,,, g
+D87,,,,,,0,,,,,unclear,,,,,,,,, g
+D88,,,,,,0,,,,,unclear,,,,,,,,, g
+D89,,,,,,0,,,,,unclear,,,,,,,,, g
+D90,,,,,,0,,,,,unclear,,,,,,,,, g
+D91,,,,,,0,,,,,unclear,,,,,,,,, g
+D92,,,,,,0,,,,,unclear,,,,,,,,, g
+D93,,,,,,0,,,,,unclear,,,,,,,,, g
+D94,,,,,,0,,,,,unclear,,,,,,,,, g
+D95,,,,,,0,,,,,unclear,,,,,,,,, g
+D96,,,,,,0,,,,,unclear,,,,,,,,, g
+D97,,,,,,0,,,,,unclear,,,,,,,,, g
+D98,,,,,,0,,,,,unclear,,,,,,,,, g
+D99,,,,,,0,,,,,unclear,,,,,,,,, g
+D100,,,,,,0,,,,,unclear,,,,,,,,, g
+D101,,,,,,0,,,,,unclear,,,,,,,,, g
+D102,,,,,,0,,,,,unclear,,,,,,,,, g
+D103,,,,,,0,,,,,unclear,,,,,,,,, g
+D104,,,,,,0,,,,,unclear,,,,,,,,, g
+D105,,,,,,0,,,,,unclear,,,,,,,,, g
+D106,,,,,,0,,,,,unclear,,,,,,,,, g
+D107,,,,,,0,,,,,unclear,,,,,,,,, g
+D108,,,,,,0,,,,,unclear,,,,,,,,, g
+D109,,,,,,0,,,,,unclear,,,,,,,,, g
+D110,,,,,,0,,,,,unclear,,,,,,,,, g
+D111,,,,,,0,,,,,unclear,,,,,,,,, g
+D112,,,,,,0,,,,,unclear,,,,,,,,, g
+D113,,,,,,0,,,,,unclear,,,,,,,,, g
+D114,,,,,,0,,,,,unclear,,,,,,,,, g
+D115,,,,,,0,,,,,unclear,,,,,,,,, g
+D116,,,,,,0,,,,,unclear,,,,,,,,, g
+D117,,,,,,0,,,,,unclear,,,,,,,,, g
+D118,,,,,,0,,,,,unclear,,,,,,,,, g
+D119,,,,,,0,,,,,unclear,,,,,,,,, g
+D120,,,,,,0,,,,,unclear,,,,,,,,, g
+D121,,,,,,0,,,,,unclear,,,,,,,,, g
+D122,,,,,,0,,,,,unclear,,,,,,,,, g
+D123,,,,,,0,,,,,unclear,,,,,,,,, g
+D124,,,,,,0,,,,,unclear,,,,,,,,, g
+D125,,,,,,0,,,,,unclear,,,,,,,,, g
+D126,,,,,,0,,,,,unclear,,,,,,,,, g
+D127,,,,,,0,,,,,unclear,,,,,,,,, g
+D128,,,,,,0,,,,,,,,,,,,,, g
+D129,,,,,,0,,,,,,,,,,,,,, g
+D130,,,,,,0,,,,,,,,,,,,,, g
+D131,,,,,,0,,,,,,,,,,,,,, g
+D132,,,,,,0,,,,,,,,,,,,,, g
+D133,,,,,,0,,,,,,,,,,,,,, g
+D134,,,,,,0,,,,,,,,,,,,,, g
+D135,,,,,,0,,,,,,,,,,,,,, g
+D136,,,,,,0,,,,,,,,,,,,,, g
+D137,,,,,,0,,,,,,,,,,,,,, g
+D138,,,,,,0,,,,,,,,,,,,,, g
+D139,,,,,,0,,,,,,,,,,,,,, g
+D140,,,,,,0,,,,,,,,,,,,,, g
+D141,,,,,,0,,,,,,,,,,,,,, g
+D142,,,,,,0,,,,,,,,,,,,,, g
+D143,,,,,,0,,,,,,,,,,,,,, g
+D144,,,,,,0,,,,,,,,,,,,,, g
+D145,,,,,,0,,,,,,,,,,,,,, g
+D146,,,,,,0,,,,,,,,,,,,,, g
+D147,,,,,,0,,,,,,,,,,,,,, g
+D148,,,,,,0,,,,,,,,,,,,,, g
+D149,,,,,,0,,,,,,,,,,,,,, g
+D150,,,,,,0,,,,,,,,,,,,,, g
+D151,,,,,,0,,,,,,,,,,,,,, g
+D152,,,,,,0,,,,,,,,,,,,,, g
+D153,,,,,,0,,,,,,,,,,,,,, g
+D154,,,,,,0,,,,,,,,,,,,,, g
+D155,,,,,,0,,,,,,,,,,,,,, g
+D156,,,,,,0,,,,,,,,,,,,,, g
+D157,,,,,,0,,,,,,,,,,,,,, g
+D158,,,,,,0,,,,,,,,,,,,,, g
+D159,,,,,,0,,,,,,,,,,,,,, g
+D160,,,,,,0,,,,,,,,,,,,,, g
+D161,,,,,,0,,,,,,,,,,,,,, g
+D162,,,,,,0,,,,,,,,,,,,,, g
+D163,,,,,,0,,,,,,,,,,,,,, g
+D164,,,,,,0,,,,,,,,,,,,,, g
+D165,,,,,,0,,,,,,,,,,,,,, g
+D166,,,,,,0,,,,,,,,,,,,,, g
+D167,,,,,,0,,,,,,,,,,,,,, g
+D168,,,,,,0,,,,,,,,,,,,,, g
+D169,,,,,,0,,,,,,,,,,,,,, g
+D170,,,,,,0,,,,,,,,,,,,,, g
+D171,,,,,,0,,,,,,,,,,,,,, g
+D172,,,,,,0,,,,,,,,,,,,,, g
+D173,,,,,,0,,,,,,,,,,,,,, g
+D174,,,,,,0,,,,,,,,,,,,,, g
+D175,,,,,,0,,,,,,,,,,,,,, g
+D176,,,,,,0,,,,,,,,,,,,,, g
+D177,,,,,,0,,,,,,,,,,,,,, g
+D178,,,,,,0,,,,,,,,,,,,,, g
+D179,,,,,,0,,,,,,,,,,,,,, g
+D180,,,,,,0,,,,,,,,,,,,,, g
+D181,,,,,,0,,,,,,,,,,,,,, g
+D182,,,,,,0,,,,,,,,,,,,,, g
+D183,,,,,,0,,,,,,,,,,,,,, g
+D184,,,,,,0,,,,,,,,,,,,,, g
+D185,,,,,,0,,,,,,,,,,,,,, g
+D186,,,,,,0,,,,,,,,,,,,,, g
+D187,,,,,,0,,,,,,,,,,,,,, g
+D188,,,,,,0,,,,,,,,,,,,,, g
+D189,,,,,,0,,,,,,,,,,,,,, g
+D190,,,,,,0,,,,,,,,,,,,,, g
+D191,,,,,,0,,,,,,,,,,,,,, g
+D192,,,,,,0,,,,,,,,,,,,,, g
+D193,,,,,,0,,,,,,,,,,,,,, g
+D194,,,,,,0,,,,,,,,,,,,,, g
+D195,,,,,,0,,,,,,,,,,,,,, g
+D196,,,,,,0,,,,,,,,,,,,,, g
+D197,,,,,,0,,,,,,,,,,,,,, g
+D198,,,,,,0,,,,,,,,,,,,,, g
+D199,,,,,,0,,,,,,,,,,,,,, g
+D200,,,,,,0,,,,,,,,,,,,,, g
+D201,,,,,,0,,,,,,,,,,,,,, g
+D202,,,,,,0,,,,,,,,,,,,,, g
+D203,,,,,,0,,,,,,,,,,,,,, g
+D204,,,,,,0,,,,,,,,,,,,,, g
+D205,,,,,,0,,,,,,,,,,,,,, g
+D206,,,,,,0,,,,,,,,,,,,,, g
+D207,,,,,,0,,,,,,,,,,,,,, g
+D208,,,,,,0,,,,,,,,,,,,,, g
+D209,,,,,,0,,,,,,,,,,,,,, g
+D210,,,,,,0,,,,,,,,,,,,,, g
+D211,,,,,,0,,,,,,,,,,,,,, g
+D212,,,,,,0,,,,,,,,,,,,,, g
+D213,,,,,,0,,,,,,,,,,,,,, g
+D214,,,,,,0,,,,,,,,,,,,,, g
+D215,,,,,,0,,,,,,,,,,,,,, g
+D216,,,,,,0,,,,,,,,,,,,,, g
+D217,,,,,,0,,,,,,,,,,,,,, g
+D218,,,,,,0,,,,,,,,,,,,,, g
+D219,,,,,,0,,,,,,,,,,,,,, g
+D220,,,,,,0,,,,,,,,,,,,,, g
+D221,,,,,,0,,,,,,,,,,,,,, g
+D222,,,,,,0,,,,,,,,,,,,,, g
+D223,,,,,,0,,,,,,,,,,,,,, g
+D224,,,,,,0,,,,,,,,,,,,,, g
+D225,,,,,,0,,,,,,,,,,,,,, g
+D226,,,,,,0,,,,,,,,,,,,,, g
+D227,,,,,,0,,,,,,,,,,,,,, g
+D228,,,,,,0,,,,,,,,,,,,,, g
+D229,,,,,,0,,,,,,,,,,,,,, g
+D230,,,,,,0,,,,,,,,,,,,,, g
+D231,,,,,,0,,,,,,,,,,,,,, g
+D232,,,,,,0,,,,,,,,,,,,,, g
+D233,,,,,,0,,,,,,,,,,,,,, g
+D234,,,,,,0,,,,,,,,,,,,,, g
+D235,,,,,,0,,,,,,,,,,,,,, g
+D236,,,,,,0,,,,,,,,,,,,,, g
+D237,,,,,,0,,,,,,,,,,,,,, g
+D238,,,,,,0,,,,,,,,,,,,,, g

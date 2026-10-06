@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /faktura.html
+Disallow: /faktura-ostatni.html
 
 Sitemap: https://cacadarky.cz/sitemap.xml
